@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #0f172a;
+  --brand: #0056d2;
+  --brand-light: #e9f1ff;
+  --accent: #0b7cff;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-brand: var(--brand);
+  --color-brand-light: var(--brand-light);
+  --color-accent: var(--accent);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+}
+
+a {
+  color: inherit;
+}
+
+.bg-brand {
+  background-color: var(--brand);
+}
+
+.bg-brand-light {
+  background-color: var(--brand-light);
+}
+
+.text-brand {
+  color: var(--brand);
+}
+
+.border-brand {
+  border-color: var(--brand);
+}
